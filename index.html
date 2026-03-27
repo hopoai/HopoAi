@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HopoAi – Automatisez votre business avec l'IA</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="#">AI<span>Integrator</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#benefits">Bénéfices</a></li>
+        <li><a href="#usecases">Cas d'usage</a></li>
+        <li><a href="#contact" class="btn-nav">Réserver un appel</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <!-- Animated grid background -->
+    <div class="hero-grid"></div>
+    <!-- Glowing orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <span class="hero-badge">🤖 Intelligence Artificielle Appliquée</span>
+      <h1 class="hero-title">
+        Automatisez votre<br />
+        <span class="gradient-text">business avec l'IA</span>
+      </h1>
+      <p class="hero-sub">
+        Moins de tâches répétitives. Plus de clients. Des résultats mesurables dès la première semaine.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Réserver un appel gratuit →</a>
+        <a href="#services" class="btn-ghost">Voir nos services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>+80%</strong>
+          <span>Gain de temps</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>–60%</strong>
+          <span>Coûts opérationnels</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>24/7</strong>
+          <span>Agents actifs</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating UI card -->
+    <div class="hero-card">
+      <div class="hcard-header">
+        <div class="hcard-dot green"></div>
+        <span>Agent IA actif</span>
+      </div>
+      <div class="hcard-msg bot">Bonjour ! Comment puis-je vous aider ? 🤖</div>
+      <div class="hcard-msg user">J'ai besoin d'une réservation pour ce soir.</div>
+      <div class="hcard-msg bot">Bien sûr ! Combien de personnes et à quelle heure ?</div>
+      <div class="hcard-typing">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== À PROPOS ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-box">
+            <div class="ab-icon">⚡</div>
+            <p>Mise en place en<br /><strong>7 jours</strong></p>
+          </div>
+          <div class="about-box accent">
+            <div class="ab-icon">🌍</div>
+            <p>Clients dans<br /><strong>12 pays</strong></p>
+          </div>
+          <div class="about-box">
+            <div class="ab-icon">🏆</div>
+            <p>+150 projets<br /><strong>réalisés</strong></p>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-label">À propos</span>
+          <h2>Nous connectons l'IA à votre réalité business</h2>
+          <p>
+            AI Integrator est une agence spécialisée dans l'intégration de l'intelligence artificielle au cœur des entreprises. Notre mission : vous libérer des tâches chronophages pour que vous puissiez vous concentrer sur ce qui compte vraiment — développer votre business.
+          </p>
+          <p>
+            Pas de jargon. Pas de promesses creuses. Juste des solutions concrètes, rapides à déployer, et immédiatement rentables.
+          </p>
+          <a href="#contact" class="btn-primary">Parlons de votre projet</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Nos services</span>
+        <h2>Trois piliers pour transformer votre entreprise</h2>
+        <p>Des solutions clé en main adaptées à votre secteur, déployées en quelques jours.</p>
+      </div>
+      <div class="services-grid">
+
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="sc-icon">🔄</div>
+          <h3>AI Automation</h3>
+          <p>Automatisez vos tâches répétitives : emails, factures, rapports, relances... Libérez vos équipes pour des missions à forte valeur ajoutée.</p>
+          <ul class="sc-list">
+            <li>✓ Flux de travail automatisés</li>
+            <li>✓ Intégration avec vos outils existants</li>
+            <li>✓ Gain de temps immédiat</li>
+          </ul>
+          <a href="#contact" class="sc-link">En savoir plus →</a>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card featured">
+          <div class="sc-badge">⭐ Populaire</div>
+          <div class="sc-icon">🤖</div>
+          <h3>AI Agents</h3>
+          <p>Des chatbots intelligents disponibles 24h/24 sur WhatsApp, votre site web ou votre support client. Ils répondent, qualifient et vendent.</p>
+          <ul class="sc-list">
+            <li>✓ Chatbot WhatsApp & Web</li>
+            <li>✓ Qualification automatique des leads</li>
+            <li>✓ Réponses personnalisées & naturelles</li>
+          </ul>
+          <a href="#contact" class="sc-link">En savoir plus →</a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="sc-icon">🔗</div>
+          <h3>AI Integration</h3>
+          <p>Connectez l'IA à votre CRM, votre boutique en ligne, vos emails ou vos outils métier. Une infrastructure IA centralisée et cohérente.</p>
+          <ul class="sc-list">
+            <li>✓ Connexion CRM (HubSpot, Salesforce…)</li>
+            <li>✓ Intégration email & calendrier</li>
+            <li>✓ API sur mesure</li>
+          </ul>
+          <a href="#contact" class="sc-link">En savoir plus →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BÉNÉFICES ===== -->
+  <section class="benefits section" id="benefits">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Pourquoi l'IA ?</span>
+        <h2>Des résultats concrets, pas des promesses</h2>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <div class="bi-icon">⏱️</div>
+          <h4>Gagnez du temps</h4>
+          <p>Automatisez jusqu'à 80 % des tâches manuelles et récupérez des heures précieuses chaque semaine.</p>
+        </div>
+        <div class="benefit-item">
+          <div class="bi-icon">💸</div>
+          <h4>Réduisez les coûts</h4>
+          <p>Un agent IA coûte une fraction d'un employé et travaille sans jamais s'arrêter.</p>
+        </div>
+        <div class="benefit-item">
+          <div class="bi-icon">📈</div>
+          <h4>Augmentez vos ventes</h4>
+          <p>Vos leads sont qualifiés et relancés automatiquement. Plus aucune opportunité ne passe à la trappe.</p>
+        </div>
+        <div class="benefit-item">
+          <div class="bi-icon">😊</div>
+          <h4>Meilleure expérience client</h4>
+          <p>Réponses instantanées, disponibilité 24/7, et un service personnalisé à grande échelle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POURQUOI NOUS ===== -->
+  <section class="whyus section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Pourquoi nous choisir</span>
+        <h2>Ce qui nous différencie</h2>
+      </div>
+      <div class="whyus-grid">
+        <div class="wu-card">
+          <span class="wu-num">01</span>
+          <h4>Déploiement rapide</h4>
+          <p>Votre solution IA est opérationnelle en moins de 7 jours ouvrés, sans complexité technique de votre côté.</p>
+        </div>
+        <div class="wu-card">
+          <span class="wu-num">02</span>
+          <h4>Sans compétences techniques requises</h4>
+          <p>Nous gérons tout. Vous utilisez simplement les outils que nous mettons en place pour vous.</p>
+        </div>
+        <div class="wu-card">
+          <span class="wu-num">03</span>
+          <h4>ROI mesurable</h4>
+          <p>Chaque projet est accompagné d'indicateurs clairs : temps économisé, conversions générées, coûts réduits.</p>
+        </div>
+        <div class="wu-card">
+          <span class="wu-num">04</span>
+          <h4>Support dédié</h4>
+          <p>Une équipe disponible après le déploiement pour ajuster, optimiser et faire évoluer votre solution.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CAS D'USAGE ===== -->
+  <section class="usecases section" id="usecases">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Cas d'usage</span>
+        <h2>Des industries transformées par l'IA</h2>
+        <p>Découvrez comment des entreprises comme la vôtre automatisent leur quotidien.</p>
+      </div>
+      <div class="uc-grid">
+
+        <div class="uc-card">
+          <div class="uc-emoji">🍽️</div>
+          <h3>Restaurant</h3>
+          <p>
+            Un agent IA gère les réservations, répond aux questions sur le menu et confirme les commandes via WhatsApp — sans intervention humaine.
+          </p>
+          <div class="uc-result">
+            <strong>Résultat :</strong> 3h/jour économisées. Zéro erreur de réservation.
+          </div>
+        </div>
+
+        <div class="uc-card">
+          <div class="uc-emoji">🛒</div>
+          <h3>E-commerce</h3>
+          <p>
+            Le chatbot répond aux questions produits, suit les colis, traite les retours et relance les paniers abandonnés automatiquement.
+          </p>
+          <div class="uc-result">
+            <strong>Résultat :</strong> +35% de conversions. Support 24/7 sans équipe supplémentaire.
+          </div>
+        </div>
+
+        <div class="uc-card">
+          <div class="uc-emoji">🏨</div>
+          <h3>Hôtel</h3>
+          <p>
+            Les réservations sont prises, confirmées et modifiées automatiquement. Les clients reçoivent toutes les infos utiles à leur arrivée.
+          </p>
+          <div class="uc-result">
+            <strong>Résultat :</strong> –50% de charge administrative. Satisfaction client +4,8/5.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TÉMOIGNAGES ===== -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Témoignages</span>
+        <h2>Ils nous font confiance</h2>
+      </div>
+      <div class="testi-grid">
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"En deux semaines, notre agent IA gérait 90 % des demandes clients sur WhatsApp. Nos commerciaux peuvent enfin se concentrer sur les ventes. Un investissement qui s'est rentabilisé en un mois."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">KA</div>
+            <div>
+              <strong>Karim Amrani</strong>
+              <span>Directeur commercial, ShopPlus</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Je gérais manuellement mes réservations sur 3 plateformes différentes. Aujourd'hui tout est centralisé et automatisé. J'ai récupéré 15 heures par semaine. C'est tout simplement incroyable."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">SB</div>
+            <div>
+              <strong>Sofia Benali</strong>
+              <span>Propriétaire, Hôtel Le Jasmin</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Le chatbot sur notre site répond à toutes les questions à ma place. Les clients sont satisfaits, les commandes augmentent, et moi j'ai enfin le temps de travailler sur ma stratégie."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">MD</div>
+            <div>
+              <strong>Mehdi Dali</strong>
+              <span>CEO, FoodieBox</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">FAQ</span>
+        <h2>Questions fréquentes</h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            Combien de temps faut-il pour mettre en place une solution ?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">
+            <p>La plupart de nos solutions sont déployées en 5 à 7 jours ouvrés. Pour des intégrations plus complexes, cela peut prendre 2 à 3 semaines.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            Ai-je besoin de compétences techniques ?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">
+            <p>Absolument pas. Nous gérons l'intégralité de la mise en place technique. Vous recevez un outil clé en main, prêt à l'emploi.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            Avec quels outils pouvez-vous intégrer l'IA ?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">
+            <p>Nous intégrons l'IA avec WhatsApp, HubSpot, Salesforce, Shopify, WordPress, Gmail, Google Calendar, et bien d'autres. Contactez-nous pour vérifier la compatibilité avec vos outils.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            Quel est le coût d'une solution IA ?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">
+            <p>Chaque projet est unique. Nous proposons des solutions adaptées à tous les budgets, avec un appel gratuit pour établir un devis personnalisé sans engagement.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            Que se passe-t-il après le déploiement ?
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">
+            <p>Nous assurons un suivi, des ajustements et une assistance continue. Vous n'êtes jamais seul après la livraison.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-label">Contact</span>
+          <h2>Prêt à automatiser votre business ?</h2>
+          <p>Réservez un appel gratuit de 30 minutes avec notre équipe. Aucun engagement. Juste une conversation pour voir comment l'IA peut transformer votre activité.</p>
+          <div class="contact-items">
+            <div class="ci">
+              <span>📧</span>
+              <a href="mailto:contact@ai-integrator.com">contact@ai-integrator.com</a>
+            </div>
+            <div class="ci">
+              <span>📱</span>
+              <a href="tel:+213xxxxxxxx">+213 XX XX XX XX</a>
+            </div>
+          </div>
+          <!-- WhatsApp CTA -->
+          <a href="https://wa.me/213XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20solutions%20IA." target="_blank" class="btn-whatsapp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Écrire sur WhatsApp
+          </a>
+        </div>
+
+        <form class="contact-form" onsubmit="handleForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" placeholder="Jean Dupont" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="jean@exemple.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="company">Entreprise (optionnel)</label>
+            <input type="text" id="company" placeholder="Mon Entreprise" />
+          </div>
+          <div class="form-group">
+            <label for="message">Décrivez votre besoin</label>
+            <textarea id="message" rows="5" placeholder="Je cherche à automatiser..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full">Envoyer ma demande →</button>
+          <p class="form-note">Réponse garantie sous 24h. Appel gratuit sans engagement.</p>
+          <div id="form-success" class="form-success" style="display:none;">✅ Message envoyé ! Nous vous recontactons sous 24h.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="logo" href="#">AI<span>Integrator</span></a>
+        <p>Transformez votre business grâce à l'intelligence artificielle.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#usecases">Cas d'usage</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 AI Integrator. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPT ===== -->
+  <script>
+    /* --- Mobile menu --- */
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+
+    /* --- FAQ toggle --- */
+    function toggleFAQ(btn) {
+      const item = btn.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    /* --- Form submit --- */
+    function handleForm(e) {
+      e.preventDefault();
+      document.getElementById('form-success').style.display = 'block';
+      e.target.reset();
+      setTimeout(() => {
+        document.getElementById('form-success').style.display = 'none';
+      }, 5000);
+    }
+
+    /* --- Scroll animations (IntersectionObserver) --- */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.service-card, .benefit-item, .uc-card, .testi-card, .wu-card, .about-box, .faq-item').forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+
+    /* --- Navbar scroll style --- */
+    window.addEventListener('scroll', () => {
+      document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+  </script>
+
+</body>
+</html>
